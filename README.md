@@ -6,7 +6,7 @@
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/RabbitGamesDev/RabbitGamesDev/main/assets/banners/banner-main.png" alt="RGS Labs — Technology, AI & Digital Experiences" width="100%">
+  <img src="https://raw.githubusercontent.com/RabbitGamesDev/RabbitGamesDev/main/assets/banners/banner-main2.png" alt="RGS Labs — Technology, AI & Digital Experiences" width="100%">
 
   <br>
 
