@@ -111,7 +111,7 @@ A web experience designed to introduce the studio, communicate its identity and 
 ### Web Development & Experiments
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/RabbitGamesDev/RabbitGamesDev/main/assets/projects/website2-preview.png" alt="DataForge project preview" width="85%">
+  <img src="assets/website.png" alt="DataForge project preview" width="85%">
 </div>
 
 We also explore web interfaces and supporting experiences for projects across the RGS Labs ecosystem.
