@@ -218,7 +218,7 @@ We separate them to keep projects organized, make their purpose clearer and prov
 
   <br><br>
 
-  <img src="assets/logos/rgslabs-logo.png" alt="RGS Labs logo" width="110">
+  <img src="assets/logos/RGSLabs.png" alt="RGS Labs logo" width="110">
 
   **RGS Labs™**
 
