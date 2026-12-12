@@ -1,183 +1,233 @@
+
+<!-- ========================================================= -->
+<!-- RGS LABS™ — DIGITAL EXPERIENCES PROFILE README             -->
+<!-- Websites · Frontend · Web Experiences                      -->
+<!-- ========================================================= -->
+
 <div align="center">
 
-# RGS Labs™ Business
+  <img src="https://raw.githubusercontent.com/RabbitGamesDev/RabbitGamesDev/main/assets/banners/banner-main.png" alt="RGS Labs — Technology, AI & Digital Experiences" width="100%">
 
-### Professional Client Repositories
+  <br>
 
-Building modern websites, landing pages and digital experiences for businesses.
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Digital+experiences%2C+built+with+purpose.;Designing+the+web+of+what's+next.;From+ideas+to+interactive+experiences." alt="Typing SVG">
 
----
+  <br><br>
 
-<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
-<img src="https://img.shields.io/badge/Projects-Professional-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/Maintained-Yes-orange?style=for-the-badge">
+  **Websites · Frontend · Digital Experiences**
+
+  A creative technology studio based in Mexico.
+
+  <br>
+
+  <a href="https://github.com/RGSLabs">
+    <img src="https://img.shields.io/badge/GitHub-RGSLabs-181717?style=flat-square&logo=github&logoColor=white">
+  </a>
+  <a href="https://www.instagram.com/rgs_labs/">
+    <img src="https://img.shields.io/badge/Instagram-RGS_Labs-E4405F?style=flat-square&logo=instagram&logoColor=white">
+  </a>
+  <a href="https://www.youtube.com/@RGS_Labs">
+    <img src="https://img.shields.io/badge/YouTube-RGS_Labs-FF0000?style=flat-square&logo=youtube&logoColor=white">
+  </a>
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-7C3AED?style=flat-square">
+  <img src="https://img.shields.io/badge/Creative%20Direction-Digital%20Experiences-A855F7?style=flat-square">
+  <img src="https://img.shields.io/badge/Origin-Mexico-181717?style=flat-square">
 
 </div>
 
 ---
 
-# About
+## 01 — About This Space
 
-Welcome to the official **RGS Labs™ Business** GitHub account.
+**Welcome to RGS Labs™ — Digital Experiences.**
 
-This organization hosts client repositories, production websites, landing pages and business solutions developed by **RGS Labs™**.
+This GitHub organization is dedicated to the web side of our technology ecosystem.
 
-Every repository published here belongs to a real project developed under professional workflows.
+Here, we explore and build websites, landing pages, frontend experiments and digital experiences that bring ideas to life.
 
----
+Our work combines design thinking, modern web technologies and practical development.
 
-# Services
+### What we work on
 
-We specialize in creating modern digital experiences for businesses.
+- **Websites** — Modern websites for brands, products and projects.
+- **Landing Pages** — Focused digital experiences for presenting ideas and products.
+- **Frontend Development** — Interactive interfaces and responsive layouts.
+- **UI Experiments** — Exploring visual systems, interactions and web technologies.
+- **Digital Experiences** — Turning concepts into accessible experiences on the web.
 
-Current services include:
-
-- 🌐 Professional Websites
-- 🚀 High-Converting Landing Pages
-- 📱 Responsive Design
-- ⚡ Performance Optimization
-- 🔍 SEO Optimization
-- 🎨 Modern UI / UX
-- 🛠 Website Maintenance
-- 🤖 AI-assisted Development
+> [!NOTE]
+> RGS Labs is based in Mexico. Our primary public content is in Spanish, while technical documentation is primarily written in English.
 
 ---
 
-# Development Workflow
+## 02 — Our Approach
 
-Every project follows the same professional workflow.
+We believe a website should be more than a collection of pages.
 
-```
-Client Brief
-      │
-      ▼
-Planning
-      │
-      ▼
-UI / UX Design
-      │
-      ▼
-Development
-      │
-      ▼
-Responsive Testing
-      │
-      ▼
-SEO Optimization
-      │
-      ▼
-Deployment
-      │
-      ▼
-Delivery
-```
+It should communicate clearly, feel intuitive and help people understand the product or brand behind it.
 
----
-
-# Technologies
-
-Projects may use:
-
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- GitHub Pages
-- Vercel
-- AI-assisted Development
-- Responsive Design Techniques
-
----
-
-# Repository Structure
-
-Each repository generally contains:
-
-```
-project-name/
-
-├── index.html
-├── about.html
-├── services.html
-├── contact.html
-├── assets/
-├── images/
-├── css/
-├── js/
-└── README.md
-```
-
-Project structures may vary depending on client requirements.
-
----
-
-# Quality Standards
-
-Every project developed under RGS Labs™ Business follows these principles.
-
-- Clean code
-- Responsive layouts
-- Fast loading
-- SEO-friendly structure
-- Mobile-first design
-- Easy maintenance
-- Scalable architecture
-
----
-
-# Privacy
-
-Client repositories may contain only the files required to operate each website.
-
-Sensitive information such as:
-
-- API Keys
-- Environment Variables
-- Database Credentials
-- Private Assets
-
-is never published.
-
----
-
-# Mission
-
-Our mission is simple.
-
-Build websites people enjoy using.
-
-Every project should be:
-
-- Professional
-- Fast
-- Modern
-- Easy to maintain
-- Ready to grow
-
----
+Our approach is built around four principles:
 
 <div align="center">
 
-## RGS Labs™
-
-### Building digital experiences that help businesses grow.
-
----
-
-Professional Websites • Landing Pages • Digital Solutions
-
----
-
-<p align="center">
-
-<a href="https://rgslabs.github.io/RGS-Labs-Landing-Page/">
-<img src="https://img.shields.io/badge/🌐_Official_Website-Visit-2563EB?style=for-the-badge">
-</a>
-
-<a href="mailto:rgslabs.contact@gmail.com">
-<img src="https://img.shields.io/badge/📧_Contact-EA4335?style=for-the-badge">
-</a>
-
-</p>
+| PRINCIPLE | OUR APPROACH |
+|:---:|---|
+| **Clarity** | Every interface should communicate its purpose. |
+| **Usability** | Experiences should feel natural to navigate. |
+| **Consistency** | Visual systems should work as a unified whole. |
+| **Evolution** | Digital products should be designed to improve. |
 
 </div>
+
+---
+
+## 03 — Selected Work & Projects
+
+A selection of web experiences, experiments and digital projects from the RGS Labs ecosystem.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/RabbitGamesDev/RabbitGamesDev/main/assets/projects/website-preview.png" alt="RGS Labs website preview" width="90%">
+</div>
+
+### RGS Labs — Official Website
+
+The digital home of RGS Labs™.
+
+A web experience designed to introduce the studio, communicate its identity and present its work.
+
+**Focus areas:**
+- Brand presentation.
+- Website structure.
+- Responsive design.
+- Digital identity.
+
+[View website](https://rabbitgamesdev.github.io/RGS-Labs/) · [View repository](https://github.com/RabbitGamesDev/RGS-Labs)
+
+---
+
+### Web Development & Experiments
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/RabbitGamesDev/RabbitGamesDev/main/assets/projects/website2-preview.png" alt="DataForge project preview" width="85%">
+</div>
+
+We also explore web interfaces and supporting experiences for projects across the RGS Labs ecosystem.
+
+These experiments help us test layouts, visual systems, interactions and different approaches to presenting digital products.
+
+---
+
+## 04 — The Web Experience Workflow
+
+Our process focuses on taking an idea and turning it into a usable digital experience.
+
+```mermaid
+flowchart TD
+    A["Concept"] --> B["Research"]
+    B --> C["Structure"]
+    C --> D["Visual Direction"]
+    D --> E["Frontend Development"]
+    E --> F["Testing"]
+    F --> G["Launch"]
+    G --> H["Continuous Improvement"]
+
+    style A fill:#18181B,color:#fff,stroke:#7C3AED
+    style D fill:#7C3AED,color:#fff,stroke:#A855F7
+    style E fill:#18181B,color:#fff,stroke:#7C3AED
+    style G fill:#7C3AED,color:#fff,stroke:#A855F7
+```
+
+> [!TIP]
+> A successful digital experience starts with a clear purpose, not with unnecessary visual complexity.
+
+---
+
+## 05 — Technologies & Tools
+
+We choose technologies according to the needs of each project.
+
+<div align="center">
+
+### Web Technologies
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="Web technologies">
+
+### Development & Deployment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,vercel,supabase" alt="Development and deployment tools">
+
+### Design
+
+<img src="https://skillicons.dev/icons?i=figma,ps" alt="Design tools">
+
+</div>
+
+---
+
+## 06 — Part of a Bigger Ecosystem
+
+RGS Labs has different development spaces, each with a specific purpose.
+
+<div align="center">
+
+| GITHUB SPACE | MAIN FOCUS |
+|:---:|---|
+| [RabbitGamesDev](https://github.com/RabbitGamesDev) | Software, AI tools, SaaS and product development. |
+| [RGSLabs](https://github.com/RGSLabs) | Websites, frontend projects and digital experiences. |
+
+</div>
+
+Both spaces are part of the same ecosystem.
+
+We separate them to keep projects organized, make their purpose clearer and provide a better experience for developers exploring our work.
+
+---
+
+## 07 — Connect With Us
+
+<div align="center">
+
+  <a href="https://github.com/RGSLabs">
+    <img src="https://img.shields.io/badge/GitHub-RGSLabs-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://github.com/RabbitGamesDev">
+    <img src="https://img.shields.io/badge/Software%20Development-RabbitGamesDev-7C3AED?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+
+  <br>
+
+  <a href="https://www.instagram.com/rgs_labs/">
+    <img src="https://img.shields.io/badge/Instagram-RGS_Labs-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+  </a>
+  <a href="https://www.youtube.com/@RGS_Labs">
+    <img src="https://img.shields.io/badge/YouTube-RGS_Labs-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
+  </a>
+
+  <br><br>
+
+  <a href="https://rabbitgamesdev.github.io/RGS-Labs/">
+    <img src="https://img.shields.io/badge/Official%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white">
+  </a>
+
+  <br><br>
+
+  <a href="mailto:rgslabs.contact@gmail.com">rgslabs.contact@gmail.com</a>
+
+  <br><br>
+
+  <img src="https://raw.githubusercontent.com/RabbitGamesDev/RabbitGamesDev/main/assets/logos/rgslabs-logo.png" alt="RGS Labs logo" width="110">
+
+  **RGS Labs™**
+
+  *Building technology for what's next.*
+
+  <sub>Digital experiences, built with purpose. · Mexico</sub>
+
+</div>
+
+<!-- ========================================================= -->
+<!-- END OF RGS LABS DIGITAL EXPERIENCES README                 -->
+<!-- ========================================================= -->
